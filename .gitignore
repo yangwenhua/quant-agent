@@ -1,0 +1,35 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output
+output/
+data_files/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+
+# Claude Code
+.claude/
